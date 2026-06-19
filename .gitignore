@@ -1,0 +1,7 @@
+.env
+price_history.json
+__pycache__/
+*.pyc
+playwright_profile/
+monitor.log
+error_screenshot.png

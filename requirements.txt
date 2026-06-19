@@ -1,0 +1,5 @@
+playwright==1.60.0
+requests==2.34.2
+python-dotenv==1.2.2
+customtkinter==5.2.2
+matplotlib==3.10.9
